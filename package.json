@@ -1,0 +1,12 @@
+{
+  "name": "multi-instance-surfer-cli",
+  "version": "0.1.0",
+  "description": "CLI wrapper for managing multiple Cloudron Surfer instances",
+  "type": "module",
+  "bin": {
+    "surf": "./surf.ts"
+  },
+  "dependencies": {
+    "yaml": "^2.7.1"
+  }
+}
